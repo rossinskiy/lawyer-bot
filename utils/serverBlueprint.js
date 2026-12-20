@@ -122,7 +122,7 @@ async function buildServer(guild) {
 
   const welcome = await getOrCreateChannel(guild, '👋・добро-пожаловать', catInfo.id);
   const rules = await getOrCreateChannel(guild, '📜・правила-и-услуги', catInfo.id);
-  const priceList = await getOrCreateChannel(guild, '💰・прайс-лист', catInfo.id);
+  const priceList = await getOrCreateChannel(guild, '📋・услуги-и-условия', catInfo.id);
   const hireChannel = await getOrCreateChannel(guild, '🤝・нанять-адвоката', catInfo.id);
   await getOrCreateChannel(guild, '📊・статистика', catInfo.id);
 
