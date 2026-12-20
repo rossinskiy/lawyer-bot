@@ -1,0 +1,15 @@
+{
+  "name": "lawyer-community-bot",
+  "version": "1.0.0",
+  "description": "Discord bot for legal community intake, contract tracking, and local reference search.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5"
+  }
+}
